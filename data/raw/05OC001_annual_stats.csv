@@ -1,27 +1,4 @@
 IDENTIFIER,STATION_NAME,STATION_NUMBER,PROV_TERR_STATE_LOC,DATA_TYPE_EN,DATA_TYPE_FR,MAX_DATE,MAX_SYMBOL_EN,MAX_SYMBOL_FR,MAX_VALUE,MIN_DATE,MIN_SYMBOL_EN,MIN_SYMBOL_FR,MIN_VALUE
-05OC001.2002.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2002-06-18,,,237.9320068359375,2002-12-10,,,228.34500122070312
-05OC001.2003.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2003-07-03,,,232.6309967041016,2003-09-15,,,227.3509979248047
-05OC001.2004.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2004-04-07,,,239.2449951171875,2004-01-01,,,227.8500061035156
-05OC001.2005.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2005-07-05,,,239.18600463867188,2005-10-05,,,228.91200256347656
-05OC001.2006.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2006-04-14,,,240.6660003662109,2006-11-07,,,227.9550018310547
-05OC001.2007.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2007-04-04,,,238.3999938964844,2007-09-23,,,227.968994140625
-05OC001.2008.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2008-04-13,,,234.32200622558597,2008-09-03,,,228.0039978027344
-05OC001.2009.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2009-04-16,,,241.0169982910156,2009-10-03,,,228.47300720214844
-05OC001.2010.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2010-04-01,,,240.1100006103516,2010-01-13,,,229.20599365234372
-05OC001.2011.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2011-04-24,,,240.85899353027344,2011-10-18,,,229.0260009765625
-05OC001.2012.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,,,,,2012-09-19,,,227.74400329589844
-05OC001.2013.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2013-05-08,,,239.0279998779297,2013-02-04,,,227.90499877929688
-05OC001.2014.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2014-04-19,,,238.29800415039065,2014-02-03,,,228.5850067138672
-05OC001.2015.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2015-05-23,,,234.1009979248047,2015-10-21,,,228.4160003662109
-05OC001.2016.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2016-03-18,,,235.54299926757807,2016-01-21,,,228.60299682617188
-05OC001.2017.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2017-04-04,,,238.74899291992188,2017-09-06,,,228.30499267578125
-05OC001.2018.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2018-04-29,,,236.1300048828125,2018-09-22,,,227.7469940185547
-05OC001.2019.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2019-04-25,,,239.61900329589844,,,,
-05OC001.2020.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2020-04-19,,,239.99400329589844,2020-10-19,,,228.42300415039065
-05OC001.2021.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2021-03-24,Partial Day,Journée incomplète,231.3070068359375,2021-08-23,,,227.1269989013672
-05OC001.2022.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2022-05-07,,,240.5469970703125,2022-01-12,,,227.9640045166016
-05OC001.2023.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2023-05-04,,,238.8040008544922,2023-12-01,,,227.94900512695312
-05OC001.2024.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2024-07-07,,,234.5570068359375,2024-10-22,,,228.03500366210935
 05OC001.1913.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1913-04-11,,,725.0,1913-03-06,Ice Conditions,Conditions à glace,7.360000133514404
 05OC001.1914.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1914-06-19,,,206.0,1914-02-01,Ice Conditions,Conditions à glace,13.899999618530272
 05OC001.1915.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1915-07-09,,,569.0,1915-01-01,Ice Conditions,Conditions à glace,21.0
@@ -88,74 +65,97 @@ IDENTIFIER,STATION_NAME,STATION_NUMBER,PROV_TERR_STATE_LOC,DATA_TYPE_EN,DATA_TYP
 05OC001.1976.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1976-04-07,,,886.0,1976-12-15,Ice Conditions,Conditions à glace,4.079999923706055
 05OC001.1977.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1977-04-10,,,126.0,1977-03-09,Ice Conditions,Conditions à glace,4.670000076293945
 05OC001.1978.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1978-04-18,,,1420.0,1978-12-19,Ice Conditions,Conditions à glace,16.100000381469727
+05OC001.1978.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1978-07-17,Sample(s) collected this day,échantillons prélevés ce jour-là,733.0,1978-12-02,,,17.0
+05OC001.1978.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1978-04-11,,,55100.0,1978-12-02,,,29.700000762939453
 05OC001.1979.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1979-05-01,,,2620.0,1979-02-06,Ice Conditions,Conditions à glace,15.100000381469728
+05OC001.1979.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1979-07-07,Sample(s) collected this day,échantillons prélevés ce jour-là,523.0,1979-02-13,,,11.0
+05OC001.1979.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1979-04-26,,,48800.0,1979-03-09,,,14.899999618530272
 05OC001.1980.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1980-04-10,,,614.0,1980-12-31,Ice Conditions,Conditions à glace,8.640000343322754
+05OC001.1980.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1980-04-08,,,674.0,1980-02-13,,,9.0
+05OC001.1980.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1980-04-09,,,33400.0,1980-12-22,,,8.510000228881836
 05OC001.1981.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1981-07-04,,,173.0,1981-02-08,Ice Conditions,Conditions à glace,6.96999979019165
+05OC001.1981.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1981-05-30,Sample(s) collected this day,échantillons prélevés ce jour-là,1560.0,1981-01-14,,,9.0
+05OC001.1981.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1981-07-03,,,22000.0,1981-01-14,,,6.590000152587891
 05OC001.1982.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1982-04-18,,,963.0,1982-02-07,Ice Conditions,Conditions à glace,27.600000381469727
+05OC001.1982.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1982-06-09,Sample(s) collected this day,échantillons prélevés ce jour-là,961.0,1982-01-06,,,8.0
+05OC001.1982.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1982-04-17,,,33200.0,1982-01-11,,,23.100000381469727
 05OC001.1983.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1983-04-10,,,714.0,1983-02-27,Ice Conditions,Conditions à glace,33.400001525878906
+05OC001.1983.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1983-06-18,Sample(s) collected this day,échantillons prélevés ce jour-là,666.0,1983-02-07,Sample(s) collected this day,échantillons prélevés ce jour-là,6.0
+05OC001.1983.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1983-04-09,,,23200.0,1983-02-27,,,17.299999237060547
 05OC001.1984.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1984-04-08,,,855.0,1984-10-14,,,8.09000015258789
+05OC001.1984.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1984-06-11,Sample(s) collected this day,échantillons prélevés ce jour-là,853.0,1984-01-01,,,10.0
+05OC001.1984.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1984-06-13,,,32700.0,1984-10-14,,,23.799999237060547
 05OC001.1985.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1985-03-29,Ice Conditions,Conditions à glace,472.0,1985-02-06,Ice Conditions,Conditions à glace,32.0
+05OC001.1985.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1985-05-17,Sample(s) collected this day,échantillons prélevés ce jour-là,1680.0,1985-03-05,,,8.0
+05OC001.1985.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1985-05-17,,,54000.0,1985-03-05,,,25.0
 05OC001.1986.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1986-04-07,,,969.0,1986-03-03,Ice Conditions,Conditions à glace,47.70000076293945
+05OC001.1986.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1986-10-02,,,729.0,1986-02-19,,,9.0
+05OC001.1986.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1986-03-31,,,25900.0,1986-02-28,,,37.59999847412109
 05OC001.1987.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1987-04-09,,,1060.0,1987-12-29,Ice Conditions,Conditions à glace,16.899999618530273
 05OC001.1988.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1988-04-08,Ice Conditions,Conditions à glace,444.0,1988-11-16,Ice Conditions,Conditions à glace,5.0
 05OC001.1989.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1989-04-23,,,1200.0,1989-12-31,Ice Conditions,Conditions à glace,4.53000020980835
 05OC001.1990.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1990-04-10,Ice Conditions,Conditions à glace,155.0,1990-01-02,Ice Conditions,Conditions à glace,3.910000085830689
+05OC001.1990.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1990-06-10,,,1230.0,,,,
 05OC001.1991.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1991-07-12,Partial Day,Journée incomplète,161.0,1991-01-23,Ice Conditions,Conditions à glace,4.409999847412109
+05OC001.1991.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1991-05-12,Sample(s) collected this day,échantillons prélevés ce jour-là,738.0,,,,
 05OC001.1992.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1992-04-04,Ice Conditions,Conditions à glace,445.0,1992-01-04,Ice Conditions,Conditions à glace,14.199999809265137
+05OC001.1992.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1992-06-25,Sample(s) collected this day,échantillons prélevés ce jour-là,1220.0,1992-03-01,,,29.0
 05OC001.1993.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1993-08-17,,,902.0,1993-01-15,Ice Conditions,Conditions à glace,23.5
+05OC001.1993.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1993-04-08,,,914.0,1993-03-01,,,15.0
 05OC001.1994.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1994-04-08,,,761.0,1994-01-10,Ice Conditions,Conditions à glace,41.20000076293945
+05OC001.1994.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1994-10-22,,,702.0,,,,
 05OC001.1995.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1995-04-02,,,1200.0,1995-03-12,Ice Conditions,Conditions à glace,44.900001525878906
+05OC001.1995.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1995-08-23,,,1530.0,,,,
 05OC001.1996.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1996-04-26,,,1870.0,1996-09-26,,,41.59999847412109
+05OC001.1996.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1996-07-24,Sample(s) collected this day,échantillons prélevés ce jour-là,560.0,,,,
 05OC001.1997.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1997-04-26,,,3650.0,1997-01-29,Ice Conditions,Conditions à glace,52.70000076293945
 05OC001.1998.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1998-03-12,Ice Conditions,Conditions à glace,780.0,1998-01-13,Ice Conditions,Conditions à glace,49.900001525878906
 05OC001.1999.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,1999-04-12,,,1660.0,1999-01-30,Ice Conditions,Conditions à glace,56.20000076293945
 05OC001.2000.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2000-07-02,,,900.0,2000-02-22,Ice Conditions,Conditions à glace,45.5
 05OC001.2001.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2001-04-25,,,1630.0,2001-10-13,,,55.5
 05OC001.2002.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2002-06-18,,,1010.0,2002-12-10,Ice Conditions,Conditions à glace,37.09999847412109
+05OC001.2002.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2002-06-18,,,237.9320068359375,2002-12-10,,,228.34500122070312
 05OC001.2003.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2003-07-03,,,402.0,2003-09-15,,,12.800000190734863
+05OC001.2003.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2003-07-03,,,232.6309967041016,2003-09-15,,,227.3509979248047
 05OC001.2004.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2004-04-07,,,1280.0,2004-02-10,Ice Conditions,Conditions à glace,11.399999618530272
+05OC001.2004.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2004-04-07,,,239.2449951171875,2004-01-01,,,227.8500061035156
 05OC001.2005.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2005-04-07,,,1080.0,2005-01-29,Ice Conditions,Conditions à glace,53.400001525878906
+05OC001.2005.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2005-07-05,,,239.18600463867188,2005-10-05,,,228.91200256347656
 05OC001.2006.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2006-04-12,,,2050.0,2006-12-03,Ice Conditions,Conditions à glace,21.899999618530277
+05OC001.2006.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2006-04-14,,,240.6660003662109,2006-11-07,,,227.9550018310547
 05OC001.2007.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2007-04-04,Ice Conditions,Conditions à glace,978.0,2007-02-22,Ice Conditions,Conditions à glace,16.5
+05OC001.2007.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2007-04-04,,,238.3999938964844,2007-09-23,,,227.968994140625
 05OC001.2008.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2008-10-23,,,557.0,2008-03-17,Ice Conditions,Conditions à glace,23.299999237060547
+05OC001.2008.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2008-04-13,,,234.32200622558597,2008-09-03,,,228.0039978027344
 05OC001.2009.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2009-04-15,,,2480.0,2009-01-18,Ice Conditions,Conditions à glace,47.900001525878906
+05OC001.2009.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2009-04-16,,,241.0169982910156,2009-10-03,,,228.47300720214844
 05OC001.2010.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2010-03-30,,,1720.0,2010-01-20,Ice Conditions,Conditions à glace,59.59999847412109
+05OC001.2010.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2010-04-01,,,240.1100006103516,2010-01-13,,,229.20599365234372
 05OC001.2011.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2011-04-24,,,2240.0,,,,
+05OC001.2011.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2011-04-24,,,240.85899353027344,2011-10-18,,,229.0260009765625
 05OC001.2012.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2012-03-21,Estimated,Estimé,446.0,2012-12-22,Ice Conditions,Conditions à glace,18.600000381469727
+05OC001.2012.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,,,,,2012-09-19,,,227.74400329589844
 05OC001.2013.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2013-05-07,,,1280.0,2013-02-04,Ice Conditions,Conditions à glace,14.100000381469728
+05OC001.2013.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2013-05-08,,,239.0279998779297,2013-02-04,,,227.90499877929688
 05OC001.2014.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2014-04-19,Ice Conditions,Conditions à glace,1000.0,2014-03-05,Ice Conditions,Conditions à glace,31.0
+05OC001.2014.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2014-04-19,,,238.29800415039065,2014-02-03,,,228.5850067138672
 05OC001.2015.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2015-05-23,,,541.0,2015-01-18,Ice Conditions,Conditions à glace,35.29999923706055
+05OC001.2015.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2015-05-23,,,234.1009979248047,2015-10-21,,,228.4160003662109
 05OC001.2016.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2016-03-18,Ice Conditions,Conditions à glace,578.0,2016-01-21,Ice Conditions,Conditions à glace,35.599998474121094
+05OC001.2016.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2016-03-18,,,235.54299926757807,2016-01-21,,,228.60299682617188
 05OC001.2017.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2017-04-03,,,1090.0,2017-12-16,Ice Conditions,Conditions à glace,32.5
+05OC001.2017.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2017-04-04,,,238.74899291992188,2017-09-06,,,228.30499267578125
 05OC001.2018.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2018-04-28,,,927.0,2018-02-22,Ice Conditions,Conditions à glace,23.0
+05OC001.2018.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2018-04-29,,,236.1300048828125,2018-09-22,,,227.7469940185547
 05OC001.2019.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2019-04-24,,,1750.0,2019-02-13,Ice Conditions,Conditions à glace,24.700000762939453
+05OC001.2019.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2019-04-25,,,239.61900329589844,,,,
 05OC001.2020.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2020-04-18,,,1960.0,2020-12-07,Ice Conditions,Conditions à glace,55.400001525878906
+05OC001.2020.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2020-04-19,,,239.99400329589844,2020-10-19,,,228.42300415039065
 05OC001.2021.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2021-05-23,,,210.0,2021-08-23,,,6.550000190734863
+05OC001.2021.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2021-03-24,Partial Day,Journée incomplète,231.3070068359375,2021-08-23,,,227.1269989013672
 05OC001.2022.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2022-05-07,,,2320.0,2022-01-17,Ice Conditions,Conditions à glace,24.0
+05OC001.2022.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2022-05-07,,,240.5469970703125,2022-01-12,,,227.9640045166016
 05OC001.2023.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2023-05-04,,,1450.0,2023-11-28,Ice Conditions,Conditions à glace,27.399999618530277
+05OC001.2023.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2023-05-04,,,238.8040008544922,2023-12-01,,,227.94900512695312
 05OC001.2024.discharge-debit,RED RIVER AT EMERSON,05OC001,MB,Discharge,Débit,2024-07-07,,,607.0,2024-11-29,Ice Conditions,Conditions à glace,30.100000381469727
-05OC001.1978.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1978-07-17,Sample(s) collected this day,échantillons prélevés ce jour-là,733.0,1978-12-02,,,17.0
-05OC001.1979.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1979-07-07,Sample(s) collected this day,échantillons prélevés ce jour-là,523.0,1979-02-13,,,11.0
-05OC001.1980.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1980-04-08,,,674.0,1980-02-13,,,9.0
-05OC001.1981.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1981-05-30,Sample(s) collected this day,échantillons prélevés ce jour-là,1560.0,1981-01-14,,,9.0
-05OC001.1982.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1982-06-09,Sample(s) collected this day,échantillons prélevés ce jour-là,961.0,1982-01-06,,,8.0
-05OC001.1983.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1983-06-18,Sample(s) collected this day,échantillons prélevés ce jour-là,666.0,1983-02-07,Sample(s) collected this day,échantillons prélevés ce jour-là,6.0
-05OC001.1984.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1984-06-11,Sample(s) collected this day,échantillons prélevés ce jour-là,853.0,1984-01-01,,,10.0
-05OC001.1985.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1985-05-17,Sample(s) collected this day,échantillons prélevés ce jour-là,1680.0,1985-03-05,,,8.0
-05OC001.1986.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1986-10-02,,,729.0,1986-02-19,,,9.0
-05OC001.1990.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1990-06-10,,,1230.0,,,,
-05OC001.1991.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1991-05-12,Sample(s) collected this day,échantillons prélevés ce jour-là,738.0,,,,
-05OC001.1992.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1992-06-25,Sample(s) collected this day,échantillons prélevés ce jour-là,1220.0,1992-03-01,,,29.0
-05OC001.1993.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1993-04-08,,,914.0,1993-03-01,,,15.0
-05OC001.1994.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1994-10-22,,,702.0,,,,
-05OC001.1995.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1995-08-23,,,1530.0,,,,
-05OC001.1996.sediment-sediment,RED RIVER AT EMERSON,05OC001,MB,Sediment in mg/L,Sédiment (mg/L),1996-07-24,Sample(s) collected this day,échantillons prélevés ce jour-là,560.0,,,,
-05OC001.1978.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1978-04-11,,,55100.0,1978-12-02,,,29.700000762939453
-05OC001.1979.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1979-04-26,,,48800.0,1979-03-09,,,14.899999618530272
-05OC001.1980.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1980-04-09,,,33400.0,1980-12-22,,,8.510000228881836
-05OC001.1981.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1981-07-03,,,22000.0,1981-01-14,,,6.590000152587891
-05OC001.1982.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1982-04-17,,,33200.0,1982-01-11,,,23.100000381469727
-05OC001.1983.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1983-04-09,,,23200.0,1983-02-27,,,17.299999237060547
-05OC001.1984.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1984-06-13,,,32700.0,1984-10-14,,,23.799999237060547
-05OC001.1985.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1985-05-17,,,54000.0,1985-03-05,,,25.0
-05OC001.1986.tonnes-tonnes,RED RIVER AT EMERSON,05OC001,MB,Daily Mean Tonnes,,1986-03-31,,,25900.0,1986-02-28,,,37.59999847412109
+05OC001.2024.level-niveaux,RED RIVER AT EMERSON,05OC001,MB,Water Level,Niveaux d'eau,2024-07-07,,,234.5570068359375,2024-10-22,,,228.03500366210935

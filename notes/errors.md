@@ -22,3 +22,11 @@ For Emerson the upper Grubbs-Beck limit is about 6,850 m³/s, nearly twice the 1
 
 **2026-12-10, regulation test at Headingley came back "no change".**
 This looked wrong. Mann-Whitney on before and after 1970 gives p = 0.18, but the 90th percentile drops from 530 to 380 m³/s, and the 2011 flood (huge upstream) only reached 545 m³/s at Headingley. Mann-Whitney compares medians, and regulation here clips the big years while leaving the ordinary ones alone. I added a two-sample KS test, which also isn't significant (p = 0.30). With only five or six top-decile years on each side, neither test has the power to see it. I didn't fix anything, I just report the numbers as they are, and I fit the post-1970 record on its own anyway because the physical reason for a break is known.
+
+**2026-12-10, fit run killed with exit 144.**
+The first full `fit.py` run died partway with exit code 144 and no traceback. Nothing was wrong with the script. The process got killed from outside, around the time my other background jobs were cleaned up. Restarted it detached (`nohup ... &`) with `python -u` so progress showed in the log. It ran through in about 6 minutes, most of that the GEV-MLE bootstraps (around 1 minute per series).
+
+**2026-12-10, API paging returned duplicate and missing days.**
+The worst one. I re-ran `run_all.sh` from scratch to check reproducibility, and `build_series.py` crashed with `TypeError: cannot use 'pandas.Series' as a dict key`. Headingley's daily file had the right row count (41,273), but its last date was 2002-10-02 instead of 2025-12-31. GeoMet's `/items` endpoint doesn't guarantee an order unless you pass `sortby`, so with `limit`/`offset` paging, one page can repeat rows from another while whole stretches never come back. The crash happened because a duplicated peak date made `.get(date)` return a Series.
+Fix: `download.py` now passes `sortby=DATE` (or `IDENTIFIER` for the annual tables). It also refuses to save if the row count differs from the API's `numberMatched` or if any key is duplicated. I checked the files from the first download, the ones the results were built on: no duplicate dates, no missing days, full span for both stations. The first pull just got lucky, so no results changed. A re-download gave byte-identical daily files.
+Lesson: a matching row count proves nothing. Check the keys too.

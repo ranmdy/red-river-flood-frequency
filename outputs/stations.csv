@@ -1,0 +1,5 @@
+station_id,hydat_station,station_name,province,drainage_area_km2,effective_drainage_area_km2,latitude,longitude,regulation,record_start,record_end,n_years
+05OC001,05OC001,Red River at Emerson,MB,103100,64930,49.00375,-97.22383,R,1913,2024,112
+05OC001-post1965,05OC001,"Red River at Emerson, 1965 on",MB,103100,64930,49.00375,-97.22383,R,1965,2024,60
+05MJ001,05MJ001,Assiniboine River at Headingley,MB,151900,58420,49.86828,-97.40528,R,1913,2025,113
+05MJ001-post1970,05MJ001,"Assiniboine River at Headingley, 1970 on",MB,151900,58420,49.86828,-97.40528,R,1970,2025,56

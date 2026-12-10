@@ -1,8 +1,9 @@
 """Fit GEV, LP3 and Gumbel to each annual max series, with bootstrap CIs and GOF.
 
-Outputs
-  results/return_levels.csv   long table, one row per station x fit x return period
-  results/fit_summary.csv     parameters, AD/KS stats with bootstrap p-values, AIC
+Outputs (column definitions are in the README)
+  outputs/return_levels.csv   one row per station x fit x standard return period
+  outputs/return_periods.csv  same thing on a dense T grid, for drawing curves (dashboard)
+  outputs/fit_summary.csv     parameters, AD/KS stats with bootstrap p-values, AIC
   figures/<stn>_frequency_curves.png, figures/<stn>_qq.png
 """
 import sys
@@ -20,11 +21,29 @@ import flood_stats as fs
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-RESULTS = ROOT / "results"
+OUT = ROOT / "outputs"
 FIGS = ROOT / "figures"
 
-NAMES = {"05OC001": "Red River at Emerson", "05MJ001": "Assiniboine River at Headingley"}
+NAMES = {
+    "05OC001": "Red River at Emerson",
+    "05OC001-post1965": "Red River at Emerson, 1965 on",
+    "05MJ001": "Assiniboine River at Headingley",
+    "05MJ001-post1970": "Assiniboine River at Headingley, 1970 on",
+}
+# Each series is (HYDAT station, first year used). The sub-records are there
+# because of what checks.py found: Pettitt puts Emerson's shift after 1964, and
+# Headingley has been regulated since the Portage Diversion opened in 1970.
+SERIES = {
+    "05OC001": ("05OC001", None),
+    "05OC001-post1965": ("05OC001", 1965),
+    "05MJ001": ("05MJ001", None),
+    "05MJ001-post1970": ("05MJ001", 1970),
+}
 RETURN_PERIODS = [2, 5, 10, 20, 25, 50, 100, 200, 500]
+# starts at 1.05 not 1.01: below that the Gumbel fits go negative at Emerson
+DENSE_T = np.unique(np.round(np.concatenate([np.logspace(np.log10(1.05), np.log10(500), 60), RETURN_PERIODS]), 2))
+LABELS = {"GEV-LMOM": "GEV (L-moments)", "GEV-MLE": "GEV (MLE)", "LP3-MOM": "LP3 (moments of logs)",
+          "LP3-LMOM": "LP3 (L-moments of logs)", "GUM-LMOM": "Gumbel (L-moments)", "GUM-MLE": "Gumbel (MLE)"}
 CI_LEVEL = 0.90
 N_BOOT = 1000
 N_GOF_SIM = 300
@@ -47,13 +66,16 @@ def pick_preferred(summary):
 
 
 def fit_station(station):
-    ams = pd.read_csv(PROC / f"{station}_annual_max.csv")
+    hydat_id, start = SERIES[station]
+    ams = pd.read_csv(PROC / f"{hydat_id}_annual_max.csv")
+    if start:
+        ams = ams[ams.year >= start]
     q = ams.peak_cms.to_numpy()
     n = len(q)
     alpha = (1 - CI_LEVEL) / 2
-    T = np.array(RETURN_PERIODS, float)
+    T = DENSE_T
 
-    level_rows, summary_rows, fitted = [], [], {}
+    level_rows, dense_rows, summary_rows, fitted = [], [], [], {}
     for fit_name, fit_fn in fs.FITS.items():
         t0 = time.time()
         dist = fit_fn(q)
@@ -63,6 +85,11 @@ def fit_station(station):
         lower, upper = np.quantile(boot, [alpha, 1 - alpha], axis=0)
         point = fs.return_level(dist, T)
         for Ti, p, lo, hi in zip(T, point, lower, upper):
+            dense_rows.append(dict(station_id=station, distribution=LABELS[fit_name], fit=fit_name,
+                                   return_period_yr=Ti, flow_m3s=round(p, 1),
+                                   lower_m3s=round(lo, 1), upper_m3s=round(hi, 1)))
+            if Ti not in RETURN_PERIODS:
+                continue
             level_rows.append(dict(
                 station=station, station_name=NAMES.get(station, station),
                 fit=fit_name, distribution=family, method=method,
@@ -86,11 +113,13 @@ def fit_station(station):
     summary["preferred"] = summary.fit == best
     levels = pd.DataFrame(level_rows)
     levels["preferred"] = levels.fit == best
+    dense = pd.DataFrame(dense_rows)
+    dense["preferred"] = dense.fit == best
     print(f"  preferred: {best}")
 
     plot_curves(station, q, fitted, levels, best)
     plot_qq(station, q, fitted)
-    return levels, summary
+    return levels, dense, summary
 
 
 def plot_curves(station, q, fitted, levels, best):
@@ -100,7 +129,7 @@ def plot_curves(station, q, fitted, levels, best):
     # Gumbel reduced variate on the x axis so Gumbel plots straight and the
     # tail behaviour of the others is easy to see
     y_obs = -np.log(-np.log(pp))
-    T_curve = np.logspace(np.log10(1.01), np.log10(1000), 200)
+    T_curve = DENSE_T
     y_curve = -np.log(-np.log(1 - 1 / T_curve))
 
     fig, ax = plt.subplots(figsize=(8, 5.5))
@@ -119,7 +148,7 @@ def plot_curves(station, q, fitted, levels, best):
     ticks = [2, 5, 10, 25, 50, 100, 200, 500]
     ax.set_xticks(-np.log(-np.log(1 - 1 / np.array(ticks))))
     ax.set_xticklabels(ticks)
-    ax.set_xlim(-1.7, -np.log(-np.log(1 - 1 / 1000)))
+    ax.set_xlim(-1.7, -np.log(-np.log(1 - 1 / 600)))
     ax.set_xlabel("Return period (years), Gumbel scale")
     ax.set_ylabel("Annual max daily flow (m³/s)")
     ax.set_title(f"{NAMES.get(station, station)} ({station})")
@@ -156,13 +185,15 @@ def plot_qq(station, q, fitted):
 
 
 if __name__ == "__main__":
-    RESULTS.mkdir(exist_ok=True)
+    OUT.mkdir(exist_ok=True)
     FIGS.mkdir(exist_ok=True)
-    all_levels, all_summary = [], []
-    for stn in sys.argv[1:] or ["05OC001", "05MJ001"]:
+    all_levels, all_dense, all_summary = [], [], []
+    for stn in sys.argv[1:] or SERIES:
         print(stn)
-        lv, sm = fit_station(stn)
+        lv, dn, sm = fit_station(stn)
         all_levels.append(lv)
+        all_dense.append(dn)
         all_summary.append(sm)
-    pd.concat(all_levels).to_csv(RESULTS / "return_levels.csv", index=False)
-    pd.concat(all_summary).to_csv(RESULTS / "fit_summary.csv", index=False)
+    pd.concat(all_levels).to_csv(OUT / "return_levels.csv", index=False)
+    pd.concat(all_dense).to_csv(OUT / "return_periods.csv", index=False)
+    pd.concat(all_summary).to_csv(OUT / "fit_summary.csv", index=False)

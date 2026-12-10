@@ -18,13 +18,13 @@ import flood_stats as fs
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
-RESULTS = ROOT / "results"
+OUT = ROOT / "outputs"
 FIGS = ROOT / "figures"
 TRIGGER_P = 0.10
 
 
 def main():
-    checks = pd.read_csv(PROC / "checks.csv")
+    checks = pd.read_csv(OUT / "checks.csv")
     rows = []
     for _, c in checks.iterrows():
         stn = c.station
@@ -76,7 +76,7 @@ def main():
         plt.close(fig)
 
     out = pd.DataFrame(rows)
-    out.to_csv(RESULTS / "nonstationary.csv", index=False)
+    out.to_csv(OUT / "nonstationary.csv", index=False)
     print(out.T.to_string())
 
 

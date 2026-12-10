@@ -1,0 +1,3 @@
+station,fitted,reason,mu0_at_mean_year,mean_year,mu1_cms_per_decade,sigma,shape_k,nll_stationary,nll_nonstationary,lr_stat,lr_p,aic_stationary,aic_nonstationary,q100_stationary,q100_effective_first_year,q100_effective_last_year
+05OC001,True,"MK p=0.00, Pettitt p=0.00",582.0,1968.5,35.3,385.1,-0.132,856.9,852.02,9.76,0.0018,1719.8,1712.04,3584.0,2822.0,3213.0
+05MJ001,False,"MK p=0.74, Pettitt p=0.44, no trend to model",,,,,,,,,,,,,,

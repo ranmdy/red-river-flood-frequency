@@ -1,0 +1,5 @@
+station_id,mk_tau,mk_p_value,mk_p_value_hamed_rao,sen_slope_m3s_per_yr,pettitt_change_after,pettitt_p_value
+05OC001,0.322,0.0,0.0,7.02,1964,0.0
+05OC001-post1965,0.109,0.2207,0.2207,4.51,1994,0.0984
+05MJ001,-0.021,0.7433,0.7433,-0.12,1976,0.4402
+05MJ001-post1970,0.138,0.134,0.1341,1.61,1994,0.0529
