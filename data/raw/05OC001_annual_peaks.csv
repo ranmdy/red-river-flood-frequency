@@ -1,0 +1,125 @@
+DATE,IDENTIFIER,STATION_NAME,STATION_NUMBER,PROV_TERR_STATE_LOC,TIMEZONE_OFFSET,DATA_TYPE_EN,DATA_TYPE_FR,PEAK_CODE_EN,PEAK_CODE_FR,UNITS_EN,UNITS_FR,SYMBOL_EN,SYMBOL_FR,PEAK
+2002-06-18T03:10,RED RIVER AT EMERSON.2002.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,237.9459991455078
+2002-12-10T09:00,RED RIVER AT EMERSON.2002.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.343994140625
+2003-07-03T23:00,RED RIVER AT EMERSON.2003.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,232.6360015869141
+2003-09-15T14:00,RED RIVER AT EMERSON.2003.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.34800720214844
+2004-04-08T01:25,RED RIVER AT EMERSON.2004.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,239.2790069580078
+2004-01-01T00:00,RED RIVER AT EMERSON.2004.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.8419952392578
+2005-07-05T18:40,RED RIVER AT EMERSON.2005.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,239.197998046875
+2005-10-05T02:35,RED RIVER AT EMERSON.2005.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.8990020751953
+2006-04-13T23:00,RED RIVER AT EMERSON.2006.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,240.6840057373047
+2006-11-12T02:50,RED RIVER AT EMERSON.2006.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.93600463867188
+2007-04-04T12:25,RED RIVER AT EMERSON.2007.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,238.40899658203125
+2007-09-23T21:45,RED RIVER AT EMERSON.2007.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.96299743652344
+2008-04-13T13:55,RED RIVER AT EMERSON.2008.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,234.38999938964844
+2008-09-03T20:05,RED RIVER AT EMERSON.2008.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.9929962158203
+2009-04-15T14:00,RED RIVER AT EMERSON.2009.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,241.0240020751953
+2009-10-03T01:00,RED RIVER AT EMERSON.2009.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.4720001220703
+2010-04-01T11:50,RED RIVER AT EMERSON.2010.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,240.13299560546875
+2010-01-13T07:00,RED RIVER AT EMERSON.2010.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,229.20399475097656
+2011-04-24T14:30,RED RIVER AT EMERSON.2011.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,240.89700317382807
+2011-10-18T14:30,RED RIVER AT EMERSON.2011.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,229.0189971923828
+2012-09-19T16:40,RED RIVER AT EMERSON.2012.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.7259979248047
+2013-05-08T01:50,RED RIVER AT EMERSON.2013.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,239.05499267578125
+2013-02-04T07:50,RED RIVER AT EMERSON.2013.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.9019927978516
+2014-04-18T23:53,RED RIVER AT EMERSON.2014.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,238.42100524902344
+2014-02-03T06:23,RED RIVER AT EMERSON.2014.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.58399963378903
+2015-05-23T12:58,RED RIVER AT EMERSON.2015.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,234.1100006103516
+2015-10-21T16:19,RED RIVER AT EMERSON.2015.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.41000366210935
+2016-03-18T09:29,RED RIVER AT EMERSON.2016.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,235.57200622558597
+2016-01-21T17:24,RED RIVER AT EMERSON.2016.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.6009979248047
+2017-04-04T16:14,RED RIVER AT EMERSON.2017.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,238.77099609375
+2017-09-07T14:43,RED RIVER AT EMERSON.2017.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.30099487304688
+2018-04-29T09:01,RED RIVER AT EMERSON.2018.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,236.13999938964844
+2018-09-22T11:45,RED RIVER AT EMERSON.2018.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.74200439453125
+2019-04-25T04:50,RED RIVER AT EMERSON.2019.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,239.64700317382807
+2020-04-19T17:40,RED RIVER AT EMERSON.2020.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,240.00900268554688
+2020-10-19T22:30,RED RIVER AT EMERSON.2020.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.41900634765625
+2021-03-24T03:30,RED RIVER AT EMERSON.2021.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,231.3809967041016
+2021-08-23T09:45,RED RIVER AT EMERSON.2021.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.1199951171875
+2022-05-07T21:25,RED RIVER AT EMERSON.2022.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,240.5800018310547
+2022-01-13T18:15,RED RIVER AT EMERSON.2022.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.95899963378903
+2023-05-04T16:40,RED RIVER AT EMERSON.2023.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,238.82000732421875
+2023-11-30T23:40,RED RIVER AT EMERSON.2023.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,227.94500732421875
+2024-07-07T16:15,RED RIVER AT EMERSON.2024.level-niveaux.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Maximum,Maximale,in metres (to millimetres),En mètres (au millimètre près),,,234.5760040283203
+2024-10-22T06:55,RED RIVER AT EMERSON.2024.level-niveaux.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Water Level,Niveaux d'eau,Minimum,Minimale,in metres (to millimetres),En mètres (au millimètre près),,,228.02200317382807
+1955-04-10T04:00,RED RIVER AT EMERSON.1955.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,680.0
+1956-04-27T07:00,RED RIVER AT EMERSON.1956.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,957.0
+1957-07-05T03:00,RED RIVER AT EMERSON.1957.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,433.0
+1958-07-12T08:00,RED RIVER AT EMERSON.1958.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,225.0
+1960-04-13T12:00,RED RIVER AT EMERSON.1960.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,864.0
+1961-03-31T11:00,RED RIVER AT EMERSON.1961.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,122.0
+1962-04-25T17:30,RED RIVER AT EMERSON.1962.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,946.0
+1963-04-13T14:00,RED RIVER AT EMERSON.1963.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,391.0
+1965-04-26T06:00,RED RIVER AT EMERSON.1965.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1310.0
+1966-04-11T15:00,RED RIVER AT EMERSON.1966.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1890.0
+1967-04-09T11:20,RED RIVER AT EMERSON.1967.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,951.0
+1973-03-27T12:40,RED RIVER AT EMERSON.1973.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,416.0
+1974-04-28T14:39,RED RIVER AT EMERSON.1974.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1230.0
+1975-05-08T03:14,RED RIVER AT EMERSON.1975.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1210.0
+1976-04-06T05:30,RED RIVER AT EMERSON.1976.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,932.0
+1977-04-10T11:00,RED RIVER AT EMERSON.1977.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,130.0
+1978-04-18T15:22,RED RIVER AT EMERSON.1978.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1430.0
+1979-05-01T20:00,RED RIVER AT EMERSON.1979.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,2630.0
+1981-07-04T13:00,RED RIVER AT EMERSON.1981.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,174.0
+1982-04-18T22:53,RED RIVER AT EMERSON.1982.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,966.0
+1983-04-10T00:00,RED RIVER AT EMERSON.1983.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,732.0
+1985-03-30T00:28,RED RIVER AT EMERSON.1985.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,477.0
+1988-04-07T23:00,RED RIVER AT EMERSON.1988.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,461.0
+1989-04-23T22:14,RED RIVER AT EMERSON.1989.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1210.0
+1990-04-10T01:45,RED RIVER AT EMERSON.1990.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,156.0
+1991-07-12T03:17,RED RIVER AT EMERSON.1991.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,161.0
+1991-01-23T19:43,RED RIVER AT EMERSON.1991.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,,,4.380000114440918
+1992-04-04T05:38,RED RIVER AT EMERSON.1992.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,447.0
+1992-01-05T05:01,RED RIVER AT EMERSON.1992.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,14.100000381469728
+1993-08-16T18:14,RED RIVER AT EMERSON.1993.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,903.0
+1993-01-16T13:11,RED RIVER AT EMERSON.1993.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,23.399999618530277
+1994-04-09T01:38,RED RIVER AT EMERSON.1994.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,763.0
+1994-01-10T02:35,RED RIVER AT EMERSON.1994.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,,,41.0
+1995-04-02T08:47,RED RIVER AT EMERSON.1995.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1200.0
+1995-03-12T10:51,RED RIVER AT EMERSON.1995.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,44.900001525878906
+1996-04-26T09:47,RED RIVER AT EMERSON.1996.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1890.0
+1996-09-26T06:17,RED RIVER AT EMERSON.1996.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,,,41.09999847412109
+1997-04-26T11:00,RED RIVER AT EMERSON.1997.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,3660.0
+1997-01-28T23:00,RED RIVER AT EMERSON.1997.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,52.70000076293945
+1998-03-12T06:00,RED RIVER AT EMERSON.1998.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,780.0
+1998-01-13T15:00,RED RIVER AT EMERSON.1998.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,49.79999923706055
+1999-04-13T17:00,RED RIVER AT EMERSON.1999.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1660.0
+1999-01-30T01:00,RED RIVER AT EMERSON.1999.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,56.09999847412109
+2000-07-02T22:30,RED RIVER AT EMERSON.2000.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,900.0
+2000-02-22T07:00,RED RIVER AT EMERSON.2000.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,45.5
+2001-04-25T13:55,RED RIVER AT EMERSON.2001.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1650.0
+2001-10-14T08:00,RED RIVER AT EMERSON.2001.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,,,55.400001525878906
+2002-06-18T03:10,RED RIVER AT EMERSON.2002.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1010.0
+2002-12-11T07:00,RED RIVER AT EMERSON.2002.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,37.0
+2003-07-03T23:00,RED RIVER AT EMERSON.2003.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,402.0
+2003-09-15T14:00,RED RIVER AT EMERSON.2003.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,,,12.800000190734863
+2004-04-07T10:40,RED RIVER AT EMERSON.2004.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1290.0
+2004-02-10T12:00,RED RIVER AT EMERSON.2004.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,11.300000190734863
+2005-04-07T11:40,RED RIVER AT EMERSON.2005.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1080.0
+2005-01-29T02:05,RED RIVER AT EMERSON.2005.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,53.400001525878906
+2006-04-13T23:00,RED RIVER AT EMERSON.2006.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,2080.0
+2006-12-02T23:00,RED RIVER AT EMERSON.2006.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,21.799999237060547
+2007-04-04T12:25,RED RIVER AT EMERSON.2007.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,979.0
+2007-02-22T20:00,RED RIVER AT EMERSON.2007.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,16.399999618530273
+2008-10-22T17:00,RED RIVER AT EMERSON.2008.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,558.0
+2008-03-18T07:00,RED RIVER AT EMERSON.2008.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,23.299999237060547
+2009-04-15T14:00,RED RIVER AT EMERSON.2009.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,2490.0
+2009-01-18T10:00,RED RIVER AT EMERSON.2009.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,47.79999923706055
+2010-03-30T13:10,RED RIVER AT EMERSON.2010.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1740.0
+2010-01-20T12:00,RED RIVER AT EMERSON.2010.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,59.59999847412109
+2011-04-24T14:30,RED RIVER AT EMERSON.2011.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,2270.0
+2013-05-08T01:50,RED RIVER AT EMERSON.2013.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1290.0
+2015-05-23T12:58,RED RIVER AT EMERSON.2015.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,542.0
+2016-03-18T09:59,RED RIVER AT EMERSON.2016.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,Ice Conditions,Conditions à glace,579.0
+2016-01-21T10:19,RED RIVER AT EMERSON.2016.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,35.5
+2017-04-03T01:19,RED RIVER AT EMERSON.2017.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1090.0
+2018-04-28T14:51,RED RIVER AT EMERSON.2018.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,930.0
+2019-04-24T08:50,RED RIVER AT EMERSON.2019.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1760.0
+2020-04-19T17:40,RED RIVER AT EMERSON.2020.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1970.0
+2021-05-23T10:45,RED RIVER AT EMERSON.2021.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,212.0
+2021-08-23T10:20,RED RIVER AT EMERSON.2021.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,,,6.380000114440918
+2022-05-07T21:25,RED RIVER AT EMERSON.2022.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,2350.0
+2022-01-17T11:55,RED RIVER AT EMERSON.2022.discharge-debit.minimum-minimale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Minimum,Minimale,,,Ice Conditions,Conditions à glace,23.899999618530277
+2023-05-04T16:40,RED RIVER AT EMERSON.2023.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,1460.0
+2024-07-07T16:15,RED RIVER AT EMERSON.2024.discharge-debit.maximum-maximale,RED RIVER AT EMERSON,05OC001,MB,-6,Discharge,Débit,Maximum,Maximale,,,,,609.0

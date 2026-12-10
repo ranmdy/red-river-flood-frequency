@@ -8,6 +8,7 @@ For each calendar year I take the max daily mean discharge, then check:
 Years where the flood window is badly gapped get dropped, everything is logged
 to data/processed/<station>_record_check.csv so the choices can be audited.
 """
+import calendar
 import sys
 from pathlib import Path
 
@@ -37,7 +38,7 @@ def build(station):
         window = q[f"{year}-{FLOOD_WINDOW[0]}":f"{year}-{FLOOD_WINDOW[1]}"]
         n_window_days = (pd.Timestamp(f"{year}-{FLOOD_WINDOW[1]}") - pd.Timestamp(f"{year}-{FLOOD_WINDOW[0]}")).days + 1
         window_gap = 1 - window.notna().sum() / n_window_days
-        days_in_year = 366 if pd.Timestamp(f"{year}-12-31").dayofyear == 366 else 365
+        days_in_year = 366 if calendar.isleap(year) else 365
         if q.notna().sum() == 0:
             rows.append(dict(year=year, days_with_flow=0, window_gap=1.0))
             continue
