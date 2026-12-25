@@ -43,6 +43,9 @@ def run_checks(station):
     # MK on log flows too, same p since it is rank based, but Sen slope in % per decade is easier to read
     _, _, _, sen_log = fs.mann_kendall(np.log(q))
     t_cp, K, pt_p = fs.pettitt(q)
+    # lag-1 again after taking out each side of the Pettitt split. A shift in the
+    # mean makes neighbouring years look alike, so the raw r overstates dependence
+    step_resid = np.concatenate([q[:t_cp + 1] - q[:t_cp + 1].mean(), q[t_cp + 1:] - q[t_cp + 1:].mean()])
     mw_half = fs.mann_whitney_split(q, n // 2)
     lo, hi, kn = fs.grubbs_beck(q)
 
@@ -51,6 +54,7 @@ def run_checks(station):
         first_year=int(years.min()), last_year=int(years.max()),
         missing_years_in_span=int(years.max() - years.min() + 1 - n),
         lag1_r=round(r1, 3), lag1_crit_95=round(1.96 / np.sqrt(n), 3),
+        lag1_r_step_resid=round(fs.lag1_autocorr(step_resid), 3),
         wald_wolfowitz_p=round(ww_p, 4),
         mk_S=int(S), mk_tau=round(S / (n * (n - 1) / 2), 3), mk_z=round(mk_z, 3), mk_p=round(mk_p, 4),
         mk_hamed_rao_p=round(hr_p, 4), hamed_rao_var_factor=round(hr_factor, 3),

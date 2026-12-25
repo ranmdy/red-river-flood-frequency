@@ -1,4 +1,4 @@
-"""Write the small tables the dashboard (project 11) reads from outputs/.
+"""Write the small tables the dashboard reads from outputs/.
 
 fit.py already writes return_periods.csv in the dashboard's format, this covers
 stations.csv, annual_max.csv, trend.csv and fit_stats.csv. Run after fit.py.

@@ -1,6 +1,6 @@
 # Red River flood frequency
 
-A flood frequency study for two long Manitoba gauges, the Red River at Emerson (05OC001) and the Assiniboine River at Headingley (05MJ001). It uses Water Survey of Canada data from HYDAT. Everything runs from scripts, from the download through to the return-period tables and figures. Running `./run_all.sh` rebuilds the lot.
+A flood frequency study for two long Manitoba gauges, the Red River at Emerson (05OC001) and the Assiniboine River at Headingley (05MJ001). It uses Water Survey of Canada data from HYDAT. Everything runs from scripts, from the download through to the return-period tables and figures. Running `./run_all.sh` rebuilds the lot. The results are also browsable in a small dashboard: https://github.com/ranmdy/flood-frequency-dashboard.
 
 I wanted to do the standard at-site analysis properly, not just fit a distribution and read off a 100-year flow. That means checking the record first (gaps, flags, independence, trend, change points, outliers), fitting more than one distribution by more than one method, putting real uncertainty on the answer, and being honest when a test says the stationarity assumption doesn't hold. For Emerson it doesn't, and that ended up being the most interesting part.
 
@@ -11,7 +11,7 @@ I wanted to do the standard at-site analysis properly, not just fit a distributi
 | Red River at Emerson | 05OC001 | 103,100 / 64,930 | 1913–2024 | 112 | R |
 | Assiniboine River at Headingley | 05MJ001 | 151,900 / 58,420 | 1913–2025 | 113 | R |
 
-Emerson sits on the Canada–US border, so it measures what the Red brings into Manitoba before the Floodway, the Winnipeg ring dikes or anything else Canadian touches it. I picked Headingley as a contrast. It is just upstream of Winnipeg, and two big flood control works upstream have changed it: the Portage Diversion, first operated in spring 1970, and Shellmouth Dam, completed in 1972 (Manitoba Transportation and Infrastructure).
+Emerson sits on the Canada–US border, so it measures what the Red brings into Manitoba before the Floodway, the Winnipeg ring dikes or anything else Canadian touches it. I picked Headingley as a contrast. It is just upstream of Winnipeg, and two big flood control works upstream have changed it: the Portage Diversion, first operated in spring 1970, and Shellmouth Dam, in operation around 1971–72 (Manitoba's own pages give both years, see the references).
 
 The data comes from the MSC GeoMet API (`api.weather.gc.ca`). It serves the HYDAT archive, so I didn't need to download the full ~1 GB sqlite file. I pulled daily mean discharge, HYDAT's own annual statistics and the annual instantaneous peaks. The station metadata, including the regulation flag, comes from the Water Office station list.
 
@@ -19,7 +19,7 @@ Data credit: Environment and Climate Change Canada, Water Survey of Canada, Nati
 
 ### Building the annual max series
 
-I used the annual maximum of daily mean flow by calendar year, not the instantaneous peaks. The instantaneous peak record is much shorter at both stations (it has only been kept consistently in recent decades), and for a 100,000 km² prairie basin a daily mean differs very little from the instantaneous peak. Calendar year works as a "water year" here because almost every peak is spring snowmelt: at Emerson, 88 of 112 annual peaks fall in April or May.
+I used the annual maximum of daily mean flow by calendar year, not the instantaneous peaks. The instantaneous peak record is much shorter at both stations (it starts in 1955, so 57 years at Emerson and 62 at Headingley), and for a 100,000 km² prairie basin a daily mean differs very little from the instantaneous peak. Calendar year works as a "water year" here because almost every peak is spring snowmelt: at Emerson, 88 of 112 annual peaks fall in April or May.
 
 `build_series.py` checks each year before using it:
 
@@ -33,10 +33,10 @@ On regulation: both stations carry the HYDAT `R` flag. Headingley's regulation i
 
 ## Method
 
-All the statistics are in `src/flood_stats.py`. I wrote the L-moment estimators myself, following Hosking and Wallis (1997, Appendix A), rather than pulling in a package. That way every step is visible. MLE uses scipy.
+All the statistics are in `src/flood_stats.py`. I wrote the L-moment estimators myself, following Hosking (1990) and Hosking and Wallis (1997, Appendix A), rather than pulling in a package. That way every step is visible. MLE uses scipy.
 
 Record checks (`checks.py`):
-- Independence: lag-1 autocorrelation against ±1.96/√n, and the Wald–Wolfowitz (1943) serial correlation test.
+- Independence: lag-1 autocorrelation against ±1.96/√n, and the Wald–Wolfowitz (1943) serial correlation test. I also repeat the lag-1 check after removing the mean on each side of the Pettitt split, since a shift in the mean alone makes neighbouring years look dependent.
 - Trend: Mann–Kendall (Mann 1945; Kendall 1975) with the tie correction, the Hamed and Rao (1998) variance correction for autocorrelation, and Sen's (1968) slope.
 - Change point: Pettitt (1979), with the usual approximate p-value.
 - Homogeneity: Mann–Whitney on the two halves of the record. At Headingley I also split at the known regulation date (1970), using Mann–Whitney and a two-sample KS test.
@@ -65,6 +65,7 @@ Non-stationary GEV (`nonstationary.py`): location linear in time (μ = μ0 + μ1
 |---|---|---|
 | Lag-1 autocorrelation (95% limit) | 0.249 (0.185) | 0.063 (0.184) |
 | Wald–Wolfowitz p | 0.005 | 0.45 |
+| Lag-1 after removing the mean on each side of the Pettitt split | 0.099 (limit 0.185) | 0.041 (limit 0.184) |
 | Mann–Kendall tau, p | 0.322, p < 0.001 | −0.021, p = 0.74 |
 | MK p with Hamed–Rao correction | < 0.001 | 0.74 |
 | Sen slope | +7.0 m³/s per year (+10.8% per decade) | −0.1 m³/s per year |
@@ -75,7 +76,7 @@ Non-stationary GEV (`nonstationary.py`): location linear in time (μ = μ0 + μ1
 
 ![Emerson annual max series](figures/05OC001_annual_max_series.png)
 
-Emerson is not stationary over its full record, and the tests are not marginal about it. The median annual peak after 1964 is almost double what it was before. The autocorrelation is significant too, which on its own would inflate a plain Mann–Kendall result. The Hamed–Rao correction doesn't rescue stationarity, though: the trend is still significant with p < 0.001. Looking at the series, the 1913–1940 part sits low: a dry stretch that includes the 1930s drought. Post-1965 floods have been bigger and more frequent (1979, 1997, 2009, 2011, 2022). When I run the same tests on 1965–2024 only, the trend mostly goes away (MK p = 0.22, Pettitt p = 0.10). That points more to a shift between regimes than a steady climb. I can't say from this data alone whether that is climate, land drainage in the basin, or both. Burn and Whitfield (2016) is a good starting point on how flood regimes have been changing across Canada.
+Emerson is not stationary over its full record, and the tests are not marginal about it. The median annual peak after 1964 is almost double what it was before. The raw lag-1 autocorrelation is significant, but most of that is the shift itself. Once the mean is taken out on each side of the change point it drops to 0.10, under the 95% limit, and inside 1965–2024 alone it is 0.07. So I don't see real year-to-year dependence here. The Hamed–Rao correction agrees: it only picks up two isolated negative lags (11 and 38 years) and its variance factor comes out at 0.49, which makes the test stronger, not weaker, so the trend stays significant at p < 0.001 either way. I wouldn't read anything into that factor beyond "the correction doesn't weaken the result". Looking at the series, 1913–1940 mostly sits low, a dry stretch that overlaps the 1930s drought. Floods since 1965 have been bigger and more frequent (1979, 1997, 2009, 2011 and 2022 are all in the top six), although the second largest of the whole record is 1950. When I run the same tests on 1965–2024 only, the trend mostly goes away (MK p = 0.22, Pettitt p = 0.10). That points more to a shift between regimes than a steady climb. I can't say from this data alone whether that is climate, land drainage in the basin, or both. Burn and Whitfield (2016) is a good starting point on how flood regimes have been changing across Canada.
 
 ![Headingley annual max series](figures/05MJ001_annual_max_series.png)
 
@@ -105,7 +106,7 @@ At Emerson the three-parameter fits agree closely up to about 50 years and then 
 
 The 1997 flood (3,650 m³/s daily mean at Emerson) comes out at roughly a 160-year event on the full-record GEV-LMOM and about 175 years on LP3-MOM. Those are rough, point estimates only, and the CIs at that range are wide.
 
-Headingley fits poorly whatever I use. AD p-values are 0.04–0.14, and the Q-Q plots show an S-shape: observed flows run above the fitted curve between about 400 and 550 m³/s, then flatten off against a ceiling near 600 m³/s. That is what a regulated, capped tail looks like. The 1970-on numbers are the more relevant set for present-day conditions, but extrapolating a regulated series to 200 or 500 years assumes the operating rules hold at floods well beyond anything they've been tested on. I wouldn't use them for design without an inflow analysis upstream of the diversion.
+Headingley fits poorly whatever I use. AD p-values are 0.04–0.14, and the Q-Q plots show an S-shape: for the GEV and Gumbel fits, observed flows run above the fitted curve between about 400 and 550 m³/s, then flatten off against a ceiling near 600 m³/s. That is what a regulated, capped tail looks like. The 1970-on numbers are the more relevant set for present-day conditions, but extrapolating a regulated series to 200 or 500 years assumes the operating rules hold at floods well beyond anything they've been tested on. I wouldn't use them for design without an inflow analysis upstream of the diversion.
 
 ![Headingley Q-Q](figures/05MJ001_qq.png)
 
@@ -140,7 +141,7 @@ Still, a linear trend is the simplest thing I could fit, and the post-1965 tests
 
 ## Running it
 
-Python 3.11 or newer. I used 3.14.
+I only ran this on Python 3.14, so I can't promise anything about older versions.
 
 ```bash
 python3 -m venv .venv
@@ -165,7 +166,7 @@ To change stations, edit `STATIONS` in `download.py` and `SERIES` / `NAMES` in `
 
 ## Output files
 
-Everything a reader or the results dashboard (project 11) needs is in `outputs/`. Flows are in m³/s, years are calendar years, and missing values are blank.
+Everything a reader or the results dashboard needs is in `outputs/`. Flows are in m³/s, years are calendar years, and missing values are blank.
 
 Series ids: `05OC001` and `05MJ001` are the full records. `05OC001-post1965` and `05MJ001-post1970` are the sub-records described above. In every table, `station_id` (or `station`) holds one of these four.
 
@@ -241,6 +242,7 @@ Series ids: `05OC001` and `05MJ001` are the full records. `05OC001-post1965` and
 ## Folder layout
 
 ```
+LICENSE            MIT
 data/raw/          API pulls as downloaded (daily, annual stats, peaks, metadata)
 data/processed/    annual max series and per-year record checks
 src/               the scripts above
@@ -248,6 +250,24 @@ outputs/           result tables (documented above)
 figures/           series, frequency curve, Q-Q and non-stationary plots
 notes/errors.md    everything that went wrong along the way and what I did about it
 ```
+
+## Status and next steps
+
+Finished: the download and record checks, the six fits per series with bootstrap CIs and bootstrap goodness-of-fit, the non-stationary GEV for Emerson, the output tables for the dashboard, and the write-up. The whole chain reruns from scratch and gives the same numbers. Every problem I hit is in `notes/errors.md`.
+
+Open, in rough order of how much I'd want them:
+
+- Bring in the pre-gauge historical floods and refit with Bulletin 17C's EMA. That is the proper fix for the poorly constrained upper tail at Emerson.
+- Find out what the HYDAT regulation flag at Emerson actually refers to, and check it against the US operating studies. At the moment that is an assumption.
+- Try a step change in location at the Pettitt point, in place of the linear trend. The post-1965 tests lean that way and I haven't fitted it.
+- Run the Multiple Grubbs–Beck test and a regional skew for LP3 if a Manitoba generalized skew can be found.
+- Naturalised flows for Headingley, or a station upstream of the Portage Diversion, to describe the natural hazard separately from the regulated one.
+
+Further out, the same pipeline should extend to more stations, and with several gauges a regional analysis (L-moment ratios across the Red and Assiniboine basins) would tighten the tails further.
+
+## Licence
+
+The code is MIT, see `LICENSE`. The HYDAT data is Environment and Climate Change Canada's, under the Open Government Licence – Canada.
 
 ## References
 
